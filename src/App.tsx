@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
-import Album from "./type";
+import type Album from "./type";
+import Pagination from "./Pagination";
 
 function App() {
   const [albums, setAlbums] = useState<Album[]>([]);
@@ -13,7 +14,11 @@ function App() {
     };
     getAlbums();
   }, []);
-  return <></>;
+  return (
+    <>
+      <Pagination></Pagination>
+    </>
+  );
 }
 
 export default App;
